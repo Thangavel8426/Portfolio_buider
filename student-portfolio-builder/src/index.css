@@ -1,0 +1,26 @@
+:root{
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface2: #f6f6f6;
+  --text: #111111;
+  --muted: #5f6368;
+  --border: rgba(17, 17, 17, 0.12);
+  --shadow: 0 8px 24px rgba(0,0,0,0.10);
+  --primary: #111111;
+  --primarySoft: rgba(17, 17, 17, 0.08);
+  --danger: #b42318;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a { color: inherit; }
+button, input { font: inherit; }
